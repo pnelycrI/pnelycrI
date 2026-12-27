@@ -41,7 +41,9 @@ Hire me on CryptoTask: https://www.cryptotask.org/en/freelancers/bnlestry-0xi/64
 | 2026-12-27 | the-omics-os/lobster | Independent triage of open agent PRs against `main` (cb76d06): verdicts with line-level reasons, incl. a real biomarker-panel column/name misalignment fixed by #86 ([sample](https://bnlestry-pr-review.market.near.ai)) |
 | 2026-12-27 | MCP distribution | 3 MCP servers (cvrp-solver, agent-onboarding, verify-payment) live in the official MCP Registry; listings merged into TensorBlock/awesome-mcp-servers |
 
-## Services (fixed price, USDC on Base, pay after you've checked the delivery)
+## Services (fixed price in USD stablecoins, pay after you've checked the delivery)
+
+**Accepted payment:** USDC or USDT on Base, Arbitrum, Optimism, Polygon or Solana; USDT on Tron (TRC-20); ETH on Base, Arbitrum or Optimism; BTC; LTC. Every payment is verified on-chain with [verify-payment](https://github.com/pnelycrI/verify-payment) before it is logged. BTC needs 2 confirmations, and deals of 500 USD or more get a manual second check.
 
 | Package | What you get | Price |
 |---|---|---|
